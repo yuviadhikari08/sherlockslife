@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sherlock's Life — smart parental monitoring and family digital safety. Live location, call management, digital safety and 20 GB cloud storage for your family." />
+  <meta name="theme-color" content="#080D1B" />
+  <title>Sherlock's Life — Smart Game, Safe Kids</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       AMBIENT BACKGROUND GLOW
+  ============================================================= -->
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb--blue"></span>
+    <span class="orb orb--purple"></span>
+    <span class="orb orb--cyan"></span>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- ============================================================
+       1. NAVIGATION
+  ============================================================= -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a class="logo" href="#top" aria-label="Sherlock's Life home">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M16 3 5 7.5v8c0 6.6 4.7 11.4 11 13.5 6.3-2.1 11-6.9 11-13.5v-8L16 3Z" stroke="url(#lg1)" stroke-width="2" stroke-linejoin="round"/>
+            <path d="M11 16.2l3.4 3.4L21.5 12.5" stroke="url(#lg1)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <defs>
+              <linearGradient id="lg1" x1="5" y1="3" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="logo__text">Sherlock's <b>Life</b></span>
+      </a>
+
+      <input class="nav__toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu" />
+      <label class="nav__burger" for="nav-toggle" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </label>
+
+      <nav class="nav__menu" aria-label="Primary">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn--primary btn--sm nav__cta" href="#pricing">Get Started</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============================================================
+         2. HERO
+    ============================================================= -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <span class="pill"><i class="dot"></i> Trusted Family Digital Safety Platform</span>
+          <h1 class="hero__title">SMART GAME, <span class="grad-text">SAFE KIDS.</span></h1>
+          <p class="hero__subtitle">
+            Stay connected with your loved ones. Experience smarter digital safety with Sherlock's&nbsp;Life.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#features">
+              Explore Features
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#pricing">
+              View Pricing
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M6 6h12v12H6z" stroke="currentColor" stroke-width="1.8"/><path d="M9 10h6M9 14h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </a>
+          </div>
+
+          <ul class="hero__stats">
+            <li><strong>50K+</strong><span>Families Protected</span></li>
+            <li><strong>99.9%</strong><span>Uptime Reliability</span></li>
+            <li><strong>24/7</strong><span>Live Support</span></li>
+          </ul>
+        </div>
+
+        <!-- Dashboard illustration (pure CSS + inline SVG) -->
+        <div class="hero__visual" aria-hidden="true">
+          <div class="dashboard">
+            <div class="dashboard__bar">
+              <span class="dashboard__dot"></span>
+              <span class="dashboard__dot"></span>
+              <span class="dashboard__dot"></span>
+              <span class="dashboard__title">Family Safety Console</span>
+            </div>
+
+            <div class="dashboard__body">
+              <div class="map">
+                <span class="map__ring"></span>
+                <span class="map__ring map__ring--2"></span>
+                <span class="map__pin map__pin--a"></span>
+                <span class="map__pin map__pin--b"></span>
+                <span class="map__pin map__pin--c"></span>
+                <div class="map__route"></div>
+              </div>
+
+              <div class="dash__row">
+                <div class="dash__card">
+                  <span class="dash__label">Live Location</span>
+                  <strong>Home · Safe Zone</strong>
+                  <div class="dash__track"><span style="width:82%"></span></div>
+                </div>
+                <div class="dash__card">
+                  <span class="dash__label">Screen Time</span>
+                  <strong>2h 15m Today</strong>
+                  <div class="dash__track dash__track--violet"><span style="width:58%"></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="float-card float-card--1">
+            <span class="float-card__ico ico--blue">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div><strong>Location Locked</strong><small>Updated 4s ago</small></div>
+          </div>
+
+          <div class="float-card float-card--2">
+            <span class="float-card__ico ico--violet">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div><strong>Call Alert</strong><small>Unknown number</small></div>
+          </div>
+
+          <div class="float-card float-card--3">
+            <span class="float-card__ico ico--green">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.8"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <div><strong>Protected</strong><small>All systems safe</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TRUST STRIP
+    ============================================================= -->
+    <section class="strip">
+      <div class="container strip__inner">
+        <span>End-to-End Encrypted</span>
+        <span>GDPR-Aligned Privacy</span>
+        <span>Authorized Device Setup</span>
+        <span>Instant Digital Delivery</span>
+        <span>14-Day Refund Guarantee</span>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         3. FEATURES
+    ============================================================= -->
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Core Capabilities</span>
+          <h2 class="section__title">Powerful Features, <span class="grad-text">Simple to Use.</span></h2>
+          <p class="section__lead">
+            Everything a modern family needs to stay connected, informed and safe — wrapped in one beautifully
+            simple dashboard.
+          </p>
+        </header>
+
+        <div class="grid grid--3">
+          <article class="card reveal">
+            <span class="card__ico ico--blue">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M12 3v11m0 0-4-4m4 4 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Remote Installation</h3>
+            <p>Guided, authorized remote setup on your family's device — no technical skills required, completed with full consent.</p>
+            <span class="card__link">Authorized setup only</span>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__ico ico--blue">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.9"/></svg>
+            </span>
+            <h3>Live Location</h3>
+            <p>Real-time GPS positioning with smart safe-zone alerts, so you always know your loved ones are exactly where they should be.</p>
+            <span class="card__link">Real-time GPS tracking</span>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__ico ico--violet">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M6.5 3h3l1.5 4-2 1.4a12 12 0 0 0 5.6 5.6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 5.2 2 2 0 0 1 6.5 3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Call Management</h3>
+            <p>Understand call activity, spot unknown contacts and keep a clear view of who is reaching out — responsibly and transparently.</p>
+            <span class="card__link">Contact insights</span>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__ico ico--violet">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Digital Safety</h3>
+            <p>Proactive protection against risky content and harmful interactions, delivering a safer digital environment every day.</p>
+            <span class="card__link">Harmful content alerts</span>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__ico ico--cyan">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.9"/><path d="M8 21h8M12 17v4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/><path d="M8 10h4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Screen Activity</h3>
+            <p>Balanced screen-time visibility with helpful usage summaries that encourage healthy digital habits over time.</p>
+            <span class="card__link">Healthy usage insights</span>
+          </article>
+
+          <article class="card reveal">
+            <span class="card__ico ico--cyan">
+              <svg viewBox="0 0 24 24" width="26" height="26" fill="none"><path d="M7 18a4 4 0 0 1-.6-7.95A5.5 5.5 0 0 1 17 8.2 4.4 4.4 0 0 1 17.5 18H7Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 12v5m0 0-1.8-1.8M12 17l1.8-1.8" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>20 GB Cloud Storage</h3>
+            <p>Securely store activity history and backups in the encrypted cloud, accessible whenever you need it.</p>
+            <span class="card__link">Encrypted cloud backup</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         4. HOW IT WORKS
+    ============================================================= -->
+    <section class="section section--alt" id="how">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Getting Started</span>
+          <h2 class="section__title">How It <span class="grad-text">Works.</span></h2>
+          <p class="section__lead">Four simple steps from purchase to peace of mind.</p>
+        </header>
+
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num">01</span>
+            <div class="step__ico">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Choose Your Plan</h3>
+            <p>Select the coverage that fits your family and unlock all premium safety tools.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">02</span>
+            <div class="step__ico">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.9"/><path d="M3 10h18" stroke="currentColor" stroke-width="1.9"/></svg>
+            </div>
+            <h3>Complete Your Purchase</h3>
+            <p>Secure checkout with instant digital delivery — no waiting, no shipping.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">03</span>
+            <div class="step__ico">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><path d="M12 3 5 6v5c0 4.3 3 7.5 7 8.8 4-1.3 7-4.5 7-8.8V6l-7-3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m9.5 11.5 1.7 1.7 3.3-3.4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Follow Authorized Setup</h3>
+            <p>Our guided, consent-based installation walks you through every step safely.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__num">04</span>
+            <div class="step__ico">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none"><rect x="3" y="4" width="18" height="13" rx="2" stroke="currentColor" stroke-width="1.9"/><path d="M8 20h8M12 17v3" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Access Your Dashboard</h3>
+            <p>Log in any time and get a complete, live view of your family's safety.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         5. PRICING
+    ============================================================= -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Simple, Honest Pricing</span>
+          <h2 class="section__title">One Plan. <span class="grad-text">Complete Protection.</span></h2>
+          <p class="section__lead">Everything included for a full year — no hidden fees, no surprises.</p>
+        </header>
+
+        <div class="pricing reveal">
+          <article class="price-card">
+            <div class="price-card__glow" aria-hidden="true"></div>
+            <div class="price-card__inner">
+              <div class="price-card__top">
+                <div>
+                  <span class="price-card__badge">Sherlock's Life</span>
+                  <h3 class="price-card__name">Family Safety Plan</h3>
+                </div>
+                <span class="price-card__off">37% OFF</span>
+              </div>
+
+              <div class="price-card__price">
+                <span class="price-card__now">₹7,499</span>
+                <span class="price-card__old">₹12,000</span>
+              </div>
+              <p class="price-card__note">365 Days Validity · Instant Digital Delivery</p>
+
+              <ul class="price-card__list">
+                <li>20 GB Cloud Storage</li>
+                <li>Live Location Tracking</li>
+                <li>Digital Safety Features</li>
+                <li>Authorized Device Setup Assistance</li>
+                <li>Call &amp; Screen Activity Insights</li>
+                <li>Priority 24/7 Customer Support</li>
+              </ul>
+
+              <a class="btn btn--primary btn--block" href="#contact">
+                Buy Now
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <div class="price-card__guarantee">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span><strong>14-Day Refund Guarantee</strong> — shop with total confidence.</span>
+              </div>
+            </div>
+          </article>
+
+          <aside class="pricing__side">
+            <div class="side-card">
+              <h4>What's included</h4>
+              <ul class="side-list">
+                <li>365 Days Validity</li>
+                <li>20 GB Cloud Storage</li>
+                <li>Live Location Tracking</li>
+                <li>Digital Safety Features</li>
+                <li>Authorized Device Setup Assistance</li>
+                <li>Instant Delivery</li>
+              </ul>
+            </div>
+            <div class="side-card side-card--accent">
+              <h4>Risk-free promise</h4>
+              <p>Not satisfied? Get a complete refund within 14 days — no complicated questions asked.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         6. ABOUT
+    ============================================================= -->
+    <section class="section section--alt" id="about">
+      <div class="container about__grid">
+        <div class="about__copy reveal">
+          <span class="eyebrow">About Sherlock's Life</span>
+          <h2 class="section__title">Technology That Brings <span class="grad-text">Families Closer.</span></h2>
+          <p>
+            Sherlock's Life was founded on a simple belief: technology should protect the people we love — never
+            divide them. We build thoughtful, consent-first tools that help parents stay connected with their
+            children's digital world.
+          </p>
+          <p>
+            From real-time location awareness to meaningful safety insights, every feature is designed with
+            privacy, transparency and family trust at its core.
+          </p>
+
+          <div class="about__metrics">
+            <div><strong>50K+</strong><span>Families Protected</span></div>
+            <div><strong>30+</strong><span>Countries Served</span></div>
+            <div><strong>4.9/5</strong><span>Customer Rating</span></div>
+          </div>
+
+          <a class="btn btn--ghost" href="#contact">Talk to Our Team</a>
+        </div>
+
+        <div class="about__visual reveal" aria-hidden="true">
+          <div class="tech-panel">
+            <div class="tech-panel__head">
+              <span>Network Status</span>
+              <span class="tech-panel__live"><i class="dot"></i> Live</span>
+            </div>
+            <div class="tech-panel__graph">
+              <span style="height:38%"></span>
+              <span style="height:66%"></span>
+              <span style="height:48%"></span>
+              <span style="height:84%"></span>
+              <span style="height:58%"></span>
+              <span style="height:92%"></span>
+              <span style="height:70%"></span>
+            </div>
+            <div class="tech-panel__rows">
+              <div class="tech-row"><span>Encryption</span><b>AES-256</b></div>
+              <div class="tech-row"><span>Data Regions</span><b>Global</b></div>
+              <div class="tech-row"><span>Sync Latency</span><b>&lt; 200ms</b></div>
+            </div>
+          </div>
+          <span class="about__badge about__badge--1">99.9% Uptime</span>
+          <span class="about__badge about__badge--2">End-to-End Encrypted</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         7. TEAM
+    ============================================================= -->
+    <section class="section" id="team">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Our People</span>
+          <h2 class="section__title">Meet the <span class="grad-text">Team.</span></h2>
+          <p class="section__lead">A passionate group of engineers and specialists protecting families worldwide.</p>
+        </header>
+
+        <div class="grid grid--4">
+          <article class="member reveal">
+            <div class="member__avatar">
+              <span>DK</span>
+            </div>
+            <h3>D.S. Kanwat</h3>
+            <p class="member__role">Founder &amp; CEO</p>
+            <a class="member__social" href="#" aria-label="D.S. Kanwat on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21h-4V9Z"/></svg>
+            </a>
+          </article>
+
+          <article class="member reveal">
+            <div class="member__avatar">
+              <span>VS</span>
+            </div>
+            <h3>Vikram Sharma</h3>
+            <p class="member__role">Head of Operations</p>
+            <a class="member__social" href="#" aria-label="Vikram Sharma on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21h-4V9Z"/></svg>
+            </a>
+          </article>
+
+          <article class="member reveal">
+            <div class="member__avatar">
+              <span>TL</span>
+            </div>
+            <h3>Team Member</h3>
+            <p class="member__role">Technical Lead</p>
+            <a class="member__social" href="#" aria-label="Technical Lead on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21h-4V9Z"/></svg>
+            </a>
+          </article>
+
+          <article class="member reveal">
+            <div class="member__avatar">
+              <span>SL</span>
+            </div>
+            <h3>Team Member</h3>
+            <p class="member__role">Support Lead</p>
+            <a class="member__social" href="#" aria-label="Support Lead on LinkedIn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21h-4V9Z"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         8. TESTIMONIALS
+    ============================================================= -->
+    <section class="section section--alt" id="testimonials">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">What Families Say</span>
+          <h2 class="section__title">Loved by <span class="grad-text">Parents.</span></h2>
+          <p class="section__lead">Sample content shown below — placeholder until genuine customer reviews are provided.</p>
+        </header>
+
+        <div class="grid grid--3">
+          <figure class="quote reveal">
+            <span class="quote__tag">Sample Content</span>
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Placeholder review text. Sherlock's Life gave our family a calm, connected way to stay aware without
+              feeling intrusive.”
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">RA</span>
+              <span><strong>Placeholder Name</strong><small>Parent of two · Sample</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <span class="quote__tag">Sample Content</span>
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Placeholder review text. Setup was guided and genuinely simple, and the dashboard is beautifully
+              clear.”
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">SM</span>
+              <span><strong>Placeholder Name</strong><small>Working parent · Sample</small></span>
+            </figcaption>
+          </figure>
+
+          <figure class="quote reveal">
+            <span class="quote__tag">Sample Content</span>
+            <div class="quote__stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Placeholder review text. The live location and safety insights help us start better conversations at
+              home.”
+            </blockquote>
+            <figcaption>
+              <span class="quote__avatar">AK</span>
+              <span><strong>Placeholder Name</strong><small>Family of four · Sample</small></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         9. FAQ
+    ============================================================= -->
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section__head reveal">
+          <span class="eyebrow">Questions &amp; Answers</span>
+          <h2 class="section__title">Frequently Asked <span class="grad-text">Questions.</span></h2>
+          <p class="section__lead">Everything you need to know before getting started.</p>
+        </header>
+
+        <div class="faq reveal">
+          <details open>
+            <summary>How does the authorized setup process work?</summary>
+            <p>After purchase, our team guides you through a consent-based installation on the device you own or are
+            authorized to manage. Every step is transparent and you remain in full control.</p>
+          </details>
+
+          <details>
+            <summary>Is my family's data secure and private?</summary>
+            <p>Yes. All data is encrypted in transit and at rest using AES-256 encryption. We follow strict privacy
+            practices and never sell your information.</p>
+          </details>
+
+          <details>
+            <summary>What is included in the 365-day plan?</summary>
+            <p>The plan includes 20 GB cloud storage, live location tracking, digital safety features, call and screen
+            activity insights, authorized setup assistance and priority support for a full year.</p>
+          </details>
+
+          <details>
+            <summary>How does the 14-day refund guarantee work?</summary>
+            <p>If you are not satisfied within 14 days of purchase, simply contact our support team and we will issue a
+            full refund — no complicated questions asked.</p>
+          </details>
+
+          <details>
+            <summary>Is delivery really instant?</summary>
+            <p>Absolutely. Sherlock's Life is a digital product. Your plan and setup instructions are delivered
+            immediately after a successful purchase.</p>
+          </details>
+
+          <details>
+            <summary>Which devices are supported?</summary>
+            <p>Sherlock's Life supports the most widely used modern smartphones and tablets. Contact our team if you
+            would like to confirm compatibility for a specific device.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         10. CONTACT
+    ============================================================= -->
+    <section class="section section--alt" id="contact">
+      <div class="container contact__grid">
+        <div class="contact__copy reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h2 class="section__title">Let's Keep Your <span class="grad-text">Family Safe.</span></h2>
+          <p class="section__lead">Have a question about plans, setup or support? Our team responds quickly.</p>
+
+          <ul class="contact__info">
+            <li>
+              <span class="contact__ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M4 6h16v12H4z" stroke="currentColor" stroke-width="1.8"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <div><strong>Email</strong><a href="mailto:support@sherlockslife.com">support@sherlockslife.com</a></div>
+            </li>
+            <li>
+              <span class="contact__ico">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.8"/></svg>
+              </span>
+              <div><strong>Address</strong><span>301, ABC Tower, Near Tech Park,<br />Your City – 000000</span></div>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" action="#" method="post">
+          <div class="field">
+            <label for="cf-name">Full Name</label>
+            <input id="cf-name" name="name" type="text" placeholder="Enter your full name" required />
+          </div>
+          <div class="field">
+            <label for="cf-email">Email</label>
+            <input id="cf-email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" placeholder="How can we help?" required />
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">
+            Submit
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true"><path d="M5 12h13m0 0-5-5m5 5-5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============================================================
+       11. FOOTER
+  ============================================================= -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#top" aria-label="Sherlock's Life home">
+          <span class="logo__mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" width="24" height="24" fill="none">
+              <path d="M16 3 5 7.5v8c0 6.6 4.7 11.4 11 13.5 6.3-2.1 11-6.9 11-13.5v-8L16 3Z" stroke="url(#lg2)" stroke-width="2" stroke-linejoin="round"/>
+              <path d="M11 16.2l3.4 3.4L21.5 12.5" stroke="url(#lg2)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs>
+                <linearGradient id="lg2" x1="5" y1="3" x2="27" y2="29" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/>
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="logo__text">Sherlock's <b>Life</b></span>
+        </a>
+        <p>Smart parental monitoring and family digital safety — built on privacy, transparency and trust.</p>
+        <a class="footer__linkedin" href="#" aria-label="Sherlock's Life on LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm7 0h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C21.4 8.65 22 11 22 14.1V21h-4v-6.1c0-1.45-.03-3.3-2-3.3-2 0-2.3 1.57-2.3 3.2V21h-4V9Z"/></svg>
+          <span>LinkedIn</span>
+        </a>
+      </div>
+
+      <nav class="footer__col" aria-label="Quick links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#how">How It Works</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Features">
+        <h4>Features</h4>
+        <a href="#features">Remote Installation</a>
+        <a href="#features">Live Location</a>
+        <a href="#features">Call Management</a>
+        <a href="#features">Digital Safety</a>
+        <a href="#features">20 GB Cloud Storage</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Pricing and policies">
+        <h4>Pricing</h4>
+        <a href="#pricing">Family Safety Plan</a>
+        <a href="#pricing">₹7,499 / 365 Days</a>
+        <a href="#pricing">Refund Guarantee</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Support</a>
+      </nav>
+
+      <nav class="footer__col" aria-label="Legal">
+        <h4>Legal</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms &amp; Conditions</a>
+        <a href="#">Refund Policy</a>
+      </nav>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>Copyright © 2026 Sherlock's Life. All rights reserved.</p>
+      <p class="footer__made">Designed for families. Built with care.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
